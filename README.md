@@ -33,7 +33,7 @@ produit a son API, son back-office et son site client, et l'équipe se connecte 
 |---|---|---|
 | [Dedravo Express](https://dedravoexpress.com) | Shopping et livraison Europe ↔ Bénin : devis, paiement en ligne, suivi des colis en temps réel, discussion avec les clients ; appli mobile iOS et Android en cours | Django, Channels (WebSocket), Celery, Vue.js, MariaDB, React Native (Expo) |
 | [DedravoMarket](https://dedravomarket.com) | Place de marché : boutiques du Bénin (pagnes, épices, artisanat), paiement en euros ou en FCFA, livraison en France | Django REST, Vue.js, PostgreSQL |
-| DedravoPay | Échange d'euros et de francs CFA entre particuliers : taux garanti et total exact affichés avant de payer, vérification d'identité | Java, Spring Boot, PostgreSQL, Vue.js |
+| [DedravoPay] (https://dedravopay.com) | Échange d'euros et de francs CFA entre particuliers : taux garanti et total exact affichés avant de payer, vérification d'identité | Java, Spring Boot, PostgreSQL, Vue.js |
 | [Focus Diaspora Connect](https://focusdiasporaconnect.com) | Accompagnement de la diaspora dans ses démarches en France : CAF, titre de séjour, logement, OFII | Django REST, Vue.js, MariaDB |
 | DEDRAVO ESPACE | Connexion unique de l'équipe à tous les produits : double authentification, rôles et droits page par page | Django, JWT signés (RS256), Vue.js |
 
