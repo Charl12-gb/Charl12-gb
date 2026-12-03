@@ -4,7 +4,8 @@
 
 Ingénieur logiciel, enseignant et formateur. Je conçois des applications web et mobiles, des API, des systèmes de
 données automatisés et des solutions d'IA qui transforment des besoins métier en résultats concrets, de l'architecture
-jusqu'à la mise en production. Plus de 4 ans d'expérience et plus de 15 projets livrés.
+jusqu'à la mise en production. Plus de 4 ans d'expérience et plus de 15 projets livrés, dont les services
+[Dedravo](#écosystème-dedravo-bénin--france) entre le Bénin et la France.
 
 [Portfolio](https://charlesgboyou.com) · [LinkedIn](https://www.linkedin.com/in/charles-gboyou-2030b0159/) ·
 [CV (PDF)](https://charlesgboyou.com/assets/cv/CV_Charles_GBOYOU_fr.pdf) ·
@@ -23,9 +24,23 @@ jusqu'à la mise en production. Plus de 4 ans d'expérience et plus de 15 projet
 
 ### Projets phares
 
+#### Écosystème Dedravo (Bénin ↔ France)
+
+Conception, développement et mise en production d'une famille de services pour la diaspora et le Bénin : chaque
+produit a son API, son back-office et son site client, et l'équipe se connecte partout avec un seul compte.
+
 | Projet | En bref | Technologies |
 |---|---|---|
-| [Dedravo Express](https://dedravoexpress.com) | Shopping et livraison Europe ↔ Bénin, en production : devis, paiement en ligne, suivi des colis, notifications | Django, Vue.js, MySQL |
+| [Dedravo Express](https://dedravoexpress.com) | Shopping et livraison Europe ↔ Bénin : devis, paiement en ligne, suivi des colis en temps réel, discussion avec les clients ; appli mobile iOS et Android en cours | Django, Channels (WebSocket), Celery, Vue.js, MariaDB, React Native (Expo) |
+| [DedravoMarket](https://dedravomarket.com) | Place de marché : boutiques du Bénin (pagnes, épices, artisanat), paiement en euros ou en FCFA, livraison en France | Django REST, Vue.js, PostgreSQL |
+| DedravoPay | Échange d'euros et de francs CFA entre particuliers : taux garanti et total exact affichés avant de payer, vérification d'identité | Java, Spring Boot, PostgreSQL, Vue.js |
+| [Focus Diaspora Connect](https://focusdiasporaconnect.com) | Accompagnement de la diaspora dans ses démarches en France : CAF, titre de séjour, logement, OFII | Django REST, Vue.js, MariaDB |
+| DEDRAVO ESPACE | Connexion unique de l'équipe à tous les produits : double authentification, rôles et droits page par page | Django, JWT signés (RS256), Vue.js |
+
+#### Autres réalisations
+
+| Projet | En bref | Technologies |
+|---|---|---|
 | [PayXOF Afrique](https://payxof.com) | FinTech web et mobile : recharges instantanées, échange crypto ↔ XOF, cartes prépayées Visa | React, React Native, Django REST, PostgreSQL |
 | Y'ello Bot · MTN Mobile Money Bénin | Assistant IA qui répond sur les politiques et procédures internes en citant les documents | Python, RAG, LLM |
 | Event · IT-Servicegroup | Billetterie : back-office web, appli mobile qui contrôle les billets par QR code même hors ligne, paiements locaux | React Native, Django, Vue.js, PostgreSQL |
