@@ -1,4 +1,5 @@
-# Génère github-metrics.svg (statistiques du profil) chaque nuit, et à la demande depuis l'onglet Actions.
+# Génère github-metrics.svg (statistiques détaillées du profil) chaque nuit, et à la demande depuis l'onglet Actions
+# (« Statistiques du profil » → « Run workflow »).
 # Secret à créer dans le dépôt : METRICS_TOKEN (jeton personnel GitHub, droits read:user et repo pour compter
 # aussi les dépôts privés).
 name: Statistiques du profil
@@ -25,11 +26,22 @@ jobs:
           filename: github-metrics.svg
           template: classic
           base: header, activity, community, repositories, metadata
-          config_timezone: Africa/Porto-Novo
+          config_timezone: Europe/Paris
           config_twemoji: no
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           plugin_languages: yes
           plugin_languages_details: percentage
-          plugin_languages_ignored: html, css, scss
           plugin_languages_limit: 8
+          plugin_languages_sections: most-used, recently-used
+          # Filtres : modifier ces lignes ; les statistiques se régénèrent à l'enregistrement du fichier.
+          # Langages à ne pas compter (fichiers de mise en page et gabarits) :
+          plugin_languages_ignored: html, css, scss, blade
+          # Période des « langages récemment utilisés », en jours :
+          plugin_languages_recent_days: 90
+          # Ne pas compter les dépôts copiés d'autres personnes (forks) :
+          repositories_forks: no
+          # Dépôts à exclure de toutes les statistiques (retirer le # et lister les noms, séparés par des virgules) :
+          # repositories_skipped: exercice-php, test-api
+          # Dépôts à exclure du calcul des langages seulement :
+          # plugin_languages_skipped: site-vitrine-ancien
