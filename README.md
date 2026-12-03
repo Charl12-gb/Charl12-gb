@@ -1,4 +1,4 @@
-# Charles GBOYOU
+# [Charles GBOYOU] (https://charlesgboyou.com)
 
 **Software Engineer · Full-Stack · Data & IA** · Île-de-France
 
